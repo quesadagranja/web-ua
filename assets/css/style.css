@@ -5,3 +5,6 @@
 
 /* Consistent page geometry and home heading color */
 html{overflow-y:scroll}body{width:100%;max-width:900px}main{min-width:0} .hero h1,.hero h1 .initial{color:var(--blue)}.publication,.publication-year{min-width:0;overflow-wrap:anywhere}
+
+/* Shared reading size: 18px (previously 16px). */
+:root{font-size:18px}.publication h3,.publication-authors,.publication-venue,.publication-links,.publication-type,#publication-count,#publication-filters button{font-size:1rem}.publication-type{padding:1px 6px}.publication h3{line-height:1.5}
