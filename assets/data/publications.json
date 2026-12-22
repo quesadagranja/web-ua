@@ -1,0 +1,322 @@
+[
+  {
+    "year": 2026,
+    "type": "Conference paper",
+    "title": "A Comparative Study of Energy Prediction in ANN Using Machine Learning Regressors",
+    "authors": [
+      "Clar V.",
+      "Boto F.",
+      "Pradera A.",
+      "Quesada C.",
+      "Pastor I."
+    ],
+    "venue": "Communications in Computer and Information Science",
+    "doi": "10.1007/978-3-032-29254-4_21",
+    "eid": "2-s2.0-105042832995"
+  },
+  {
+    "year": 2026,
+    "type": "Article",
+    "title": "DEPGEMAN: A Conceptual Framework Integrating Energy Management and Physical-Asset Maintenance for the Life-Cycle Governance of Positive Energy Districts",
+    "authors": [
+      "Pérez Moreno V.M.",
+      "Castillo-Calzadilla T.",
+      "Bejarano H.J.E.",
+      "Quesada-Granja C."
+    ],
+    "venue": "Energies",
+    "doi": "10.3390/en19204777",
+    "eid": "2-s2.0-105054986073"
+  },
+  {
+    "year": 2025,
+    "type": "Article",
+    "title": "A data-driven methodology for deriving electricity consumption typologies from smart meters",
+    "authors": [
+      "Quesada C.",
+      "Montero-Manso P.",
+      "Pflugradt N.",
+      "Astigarraga L.",
+      "Merveille C.",
+      "Casado-Mansilla D.",
+      "Borges C.E."
+    ],
+    "venue": "Energy Reports",
+    "doi": "10.1016/j.egyr.2025.09.002",
+    "eid": "2-s2.0-105016660987"
+  },
+  {
+    "year": 2025,
+    "type": "Article",
+    "title": "Climate change from B to Z: a cross-generational perception study in Spain",
+    "authors": [
+      "Divasson-J A.",
+      "Aguayo-Mendoza A.",
+      "Quesada C.",
+      "Casado-Mansilla D.",
+      "Borges C.E."
+    ],
+    "venue": "Frontiers in Environmental Science",
+    "doi": "10.3389/fenvs.2025.1511398",
+    "eid": "2-s2.0-86000344888"
+  },
+  {
+    "year": 2024,
+    "type": "Conference paper",
+    "title": "A multi-parametric model for progression of metabolic dysfunction-associated steatohepatitis (MASH) in humans",
+    "authors": [
+      "Baek J.",
+      "Sanabria S.",
+      "Oyarzabal I.",
+      "Echevarria-Uraga J.J.",
+      "Quesada C.",
+      "Dahl J.",
+      "Parker K.J."
+    ],
+    "venue": "IEEE Ultrasonics, Ferroelectrics, and Frequency Control Joint Symposium, UFFC-JS 2024 - Proceedings",
+    "doi": "10.1109/UFFC-JS60046.2024.10793524",
+    "eid": "2-s2.0-85216482908"
+  },
+  {
+    "year": 2024,
+    "type": "Article",
+    "title": "An electricity smart meter dataset of Spanish households: insights into consumption patterns",
+    "authors": [
+      "Quesada C.",
+      "Astigarraga L.",
+      "Merveille C.",
+      "Borges C.E."
+    ],
+    "venue": "Scientific Data",
+    "doi": "10.1038/s41597-023-02846-0",
+    "eid": "2-s2.0-85181973577"
+  },
+  {
+    "year": 2023,
+    "type": "Book chapter",
+    "title": "Surgery simulators based on model-order reduction",
+    "authors": [
+      "Quesada C.",
+      "Badías A.",
+      "González D.",
+      "Alfaro I.",
+      "Chinesta F.",
+      "Cueto E."
+    ],
+    "venue": "Reduced Order Models for the Biomechanics of Living Organs",
+    "doi": "10.1016/B978-0-32-389967-3.00029-9",
+    "eid": "2-s2.0-85199045960"
+  },
+  {
+    "year": 2022,
+    "type": "Review",
+    "title": "Is a massive deployment of renewable-based low voltage direct current microgrids feasible? Converters, protections, controllers, and social approach",
+    "authors": [
+      "Castillo-Calzadilla T.",
+      "Cuesta M.A.",
+      "Quesada C.",
+      "Olivares-Rodriguez C.",
+      "Macarulla A.M.",
+      "Legarda J.",
+      "Borges C.E."
+    ],
+    "venue": "Energy Reports",
+    "doi": "10.1016/j.egyr.2022.09.067",
+    "eid": "2-s2.0-85138469844"
+  },
+  {
+    "year": 2021,
+    "type": "Article",
+    "title": "A data-driven space-time-parameter reduced-order model with manifold learning for coupled problems: Application to deformable capsules flowing in microchannels",
+    "authors": [
+      "Boubehziz T.",
+      "Quesada-Granja C.",
+      "Dupont C.",
+      "Villon P.",
+      "De Vuyst F.",
+      "Salsac A.-V."
+    ],
+    "venue": "Entropy",
+    "doi": "10.3390/e23091193",
+    "eid": "2-s2.0-85115029019"
+  },
+  {
+    "year": 2021,
+    "type": "Article",
+    "title": "Diffuse approximation for identification of the mechanical properties of microcapsules",
+    "authors": [
+      "Quesada C.",
+      "Dupont C.",
+      "Villon P.",
+      "Salsac A.-V."
+    ],
+    "venue": "Mathematics and Mechanics of Solids",
+    "doi": "10.1177/1081286520977602",
+    "eid": "2-s2.0-85098070164"
+  },
+  {
+    "year": 2021,
+    "type": "Article",
+    "title": "Real-time prediction of the deformation of microcapsules using Proper Orthogonal Decomposition",
+    "authors": [
+      "Quesada C.",
+      "Villon P.",
+      "Salsac A.-V."
+    ],
+    "venue": "Journal of Fluids and Structures",
+    "doi": "10.1016/j.jfluidstructs.2020.103193",
+    "eid": "2-s2.0-85097893472"
+  },
+  {
+    "year": 2018,
+    "type": "Article",
+    "title": "Haptic simulation of tissue tearing during surgery",
+    "authors": [
+      "Quesada C.",
+      "Alfaro I.",
+      "González D.",
+      "Chinesta F.",
+      "Cueto E."
+    ],
+    "venue": "International Journal for Numerical Methods in Biomedical Engineering",
+    "doi": "10.1002/cnm.2926",
+    "eid": "2-s2.0-85035138461"
+  },
+  {
+    "year": 2018,
+    "type": "Conference paper",
+    "title": "Identification of the mechanical properties of microcapsules using diffuse approximation",
+    "authors": [
+      "Quesada C.",
+      "Villon P.",
+      "Salsac A.-V."
+    ],
+    "venue": "2018 13th System of Systems Engineering Conference, SoSE 2018",
+    "doi": "10.1109/SYSOSE.2018.8428739",
+    "eid": "2-s2.0-85052325102"
+  },
+  {
+    "year": 2016,
+    "type": "Article",
+    "title": "Computational vademecums for real-time simulation of surgical cutting in haptic environments",
+    "authors": [
+      "Quesada C.",
+      "González D.",
+      "Alfaro I.",
+      "Cueto E.",
+      "Chinesta F."
+    ],
+    "venue": "International Journal for Numerical Methods in Engineering",
+    "doi": "10.1002/nme.5252",
+    "eid": "2-s2.0-84962869264"
+  },
+  {
+    "year": 2016,
+    "type": "Article",
+    "title": "Real-time simulation techniques for augmented learning in science and engineering",
+    "authors": [
+      "Quesada C.",
+      "González D.",
+      "Alfaro I.",
+      "Cueto E.",
+      "Huerta A.",
+      "Chinesta F."
+    ],
+    "venue": "Visual Computer",
+    "doi": "10.1007/s00371-015-1134-7",
+    "eid": "2-s2.0-84930167975"
+  },
+  {
+    "year": 2015,
+    "type": "Article",
+    "title": "A proper generalized decomposition approach for high-order problems; [Un método de descomposición propia generalizada para operadores diferenciales de alto orden]",
+    "authors": [
+      "Quesada C.",
+      "Xu G.",
+      "González D.",
+      "Alfaro I.",
+      "Leygue A.",
+      "Visonneau M.",
+      "Cueto E.",
+      "Chinesta F."
+    ],
+    "venue": "Revista Internacional de Metodos Numericos para Calculo y Diseno en Ingenieria",
+    "doi": "10.1016/j.rimni.2014.09.001",
+    "eid": "2-s2.0-84932111003"
+  },
+  {
+    "year": 2015,
+    "type": "Article",
+    "title": "Computational vademecums for the real-time simulation of haptic collision between nonlinear solids",
+    "authors": [
+      "González D.",
+      "Alfaro I.",
+      "Quesada C.",
+      "Cueto E.",
+      "Chinesta F."
+    ],
+    "venue": "Computer Methods in Applied Mechanics and Engineering",
+    "doi": "10.1016/j.cma.2014.09.029",
+    "eid": "2-s2.0-84909953122"
+  },
+  {
+    "year": 2015,
+    "type": "Book chapter",
+    "title": "Vademecums for real-time computational surgery",
+    "authors": [
+      "Gonzalez D.",
+      "Alfaro I.",
+      "Quesada C.",
+      "Cueto E.",
+      "Chinesta F."
+    ],
+    "venue": "Computational Biomechanics for Medicine: New Approaches and New Applications",
+    "doi": "10.1007/978-3-319-15503-6_1",
+    "eid": "2-s2.0-84943777738"
+  },
+  {
+    "year": 2014,
+    "type": "Conference paper",
+    "title": "PGD-based model reduction for surgery simulation: Solid dynamics and contact detection",
+    "authors": [
+      "Quesada C.",
+      "Alfaro I.",
+      "González D.",
+      "Cueto E.",
+      "Chinesta F."
+    ],
+    "venue": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)",
+    "doi": "10.1007/978-3-319-12057-7_22",
+    "eid": "2-s2.0-84911365078"
+  },
+  {
+    "year": 2009,
+    "type": "Conference paper",
+    "title": "A case study in distributing a system C model",
+    "authors": [
+      "Galiano V.",
+      "Martínez M.",
+      "Migallón H.",
+      "Pérez-Caparrós D.",
+      "Quesada C."
+    ],
+    "venue": "Lecture Notes in Computer Science (including subseries Lecture Notes in Artificial Intelligence and Lecture Notes in Bioinformatics)",
+    "doi": "10.1007/978-3-642-02481-8_14",
+    "eid": "2-s2.0-77952600086"
+  },
+  {
+    "year": 2009,
+    "type": "Article",
+    "title": "A Statistically Customisable Web Benchmarking Tool",
+    "authors": [
+      "Gilly K.",
+      "Quesada-Granja C.",
+      "Alcaraz S.",
+      "Juiz C.",
+      "Puigjaner R."
+    ],
+    "venue": "Electronic Notes in Theoretical Computer Science",
+    "doi": "10.1016/j.entcs.2009.02.052",
+    "eid": "2-s2.0-62649154825"
+  }
+]
